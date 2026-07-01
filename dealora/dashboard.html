@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Dealora</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html" class="logo">Deal<span>ora</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="wishlist.html">Wishlist <span class="cart-badge" id="wish-count">0</span></a>
+      <a href="cart.html">Cart <span class="cart-badge" id="cart-count">0</span></a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="login.html" id="auth-link" class="nav-cta">Login</a>
+    </div>
+  </nav>
+</header>
+
+<section class="section container">
+  <div class="profile-box">
+    <h2 id="dash-name">Guest</h2>
+    <p id="dash-email">Not logged in</p>
+  </div>
+
+  <div class="dash-grid">
+    <div class="dash-card">
+      <h3>Items in Cart</h3>
+      <p class="big" id="dash-cart-count">0</p>
+    </div>
+    <div class="dash-card">
+      <h3>Wishlist Items</h3>
+      <p class="big" id="dash-wish-count">0</p>
+    </div>
+  </div>
+
+  <button class="btn btn-outline" style="margin-top:24px" onclick="logout()">Log Out</button>
+</section>
+
+<footer>Dealora — built with HTML, CSS, and JavaScript.</footer>
+
+<script src="js/app.js"></script>
+<script>requireAuth();</script>
+</body>
+</html>
